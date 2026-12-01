@@ -21,9 +21,9 @@
         <h1>Yabets Alelign</h1>
         <img src="images/profile.jpg" alt="Portrait of Yabets Alelign smiling" title="Yabets Alelign" width="200"
             height="200">
-        <p>Software Engineering student and aspiring web developer.</p>
+        <p class="tagline">Software Engineering student and aspiring web developer.</p>
 
-        <button type="button" onclick="document.getElementById('hireDialog').showModal()">Hire me</button>
+        <button class="btn" type="button" onclick="document.getElementById('hireDialog').showModal()">Hire me</button>
         <dialog id="hireDialog">
             <h2>Available for internships</h2>
             <p>I am available for internships and freelance web projects from June 2027.</p>
@@ -135,7 +135,7 @@
 
         <section id="projects">
             <h2>Projects</h2>
-            <article>
+            <article class="card">
                 <h3>StockFlow</h3>
                 <p>A mobile-first inventory and sales app for a small wholesale workflow. It records stock movements,
                     sales, and customer payments as transactions.</p>
@@ -148,7 +148,7 @@
                 </figure>
             </article>
 
-            <article>
+            <article class="card">
                 <h3>SuperDimm</h3>
                 <p>A telecom service platform connecting customer service requests with internal operations workflows
                     and role-based access.</p>
@@ -161,7 +161,7 @@
                 </figure>
             </article>
 
-            <article>
+            <article class="card">
                 <h3>Next</h3>
                 <p>A productivity app built around manageable next steps, flexible routines, and returning to work
                     without streak pressure.</p>
@@ -174,7 +174,7 @@
                 </figure>
             </article>
 
-            <article>
+            <article class="card">
                 <h3>Recovery Tracker</h3>
                 <p>A local-first app for recording recovery goals, daily check-ins, reflections, and progress.</p>
                 <p><strong>Technologies:</strong> React, TypeScript, Vite, Tailwind CSS</p>
@@ -335,8 +335,8 @@
                     <label for="copy">Send me a copy of this message</label>
                 </fieldset>
 
-                <button type="submit">Send Message</button>
-                <button type="reset">Clear</button>
+                <button class="btn" type="submit">Send Message</button>
+                <button class="btn btn-secondary" type="reset">Clear</button>
             </form>
 
             <h3>Password input demonstration</h3>

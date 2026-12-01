@@ -1,8 +1,9 @@
-﻿/* Portfolio stylesheet for shared site styles. */
+﻿/* Yabets Alelign portfolio stylesheet — Chapter 3 styling. */
 
 /* Palette
    Primary: #1f5fa8
    Dark: #22313f
+   Secondary: #5a6b7d
    Accent: hsl(37, 91%, 55%)
    Light: #f4f6f9
 */
@@ -26,6 +27,7 @@ body {
     line-height: 1.6;
 }
 
+/* Typography */
 h1, h2, h3 {
     line-height: 1.2;
     font-weight: 600;
@@ -70,6 +72,7 @@ pre {
     font-family: 'Courier New', monospace;
 }
 
+/* Components */
 .tagline {
     text-align: center;
     font-size: 1.2rem;
@@ -133,13 +136,14 @@ legend ~ label {
     font-weight: 600;
 }
 
-/* Forms */
+/* Forms and attribute selectors */
 input[type="text"],
 input[type="email"],
 input[type="number"],
 input[type="date"],
 select,
 textarea {
+    max-width: 100%;
     border: 2px solid #1f5fa8;
     padding: 0.4rem;
     font-family: inherit;
@@ -181,6 +185,7 @@ h2 + p::first-line {
     font-weight: 600;
 }
 
+/* Link states */
 a:link {
     color: #1f5fa8;
 }
@@ -216,6 +221,7 @@ tbody tr:nth-child(even) {
     background-color: #eef2f7;
 }
 
+/* Page layout */
 main {
     max-width: 700px;
     margin: 0 auto;
@@ -265,11 +271,17 @@ aside {
     background-image: radial-gradient(circle at top left, #fff3dc, white 70%);
 }
 
+/* Responsive media */
+img,
+video,
+audio {
+    max-width: 100%;
+    height: auto;
+}
+
 .card img,
 .card video {
     display: block;
-    max-width: 100%;
-    height: auto;
 }
 
 .card img {
@@ -292,6 +304,9 @@ fieldset {
 }
 
 table {
+    display: block;
+    max-width: 100%;
+    overflow-x: auto;
     border-collapse: collapse;
     margin: 1rem 0;
     background-color: white;
@@ -311,10 +326,12 @@ caption {
 ul ul {
     list-style-type: square;
 }
+/* Background effects */
 dialog::backdrop {
     background-color: rgba(11, 45, 85, 0.6);
 }
 
+/* Header text and controls */
 header h1 {
     color: white;
 }
